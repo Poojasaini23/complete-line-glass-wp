@@ -1,0 +1,1798 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body,
+p,
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-family: "Roboto", sans-serif;
+    color: black;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+ul li a {
+    color: black;
+}
+
+a {
+    color: black;
+}
+
+ul li {
+    padding: 10px 0px;
+}
+
+ul li, p {
+    font-family: Montserrat;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 28.8px;
+    color: #000;
+}
+
+img {
+    max-width: 100%;
+}
+
+h1 {
+    color: #fff;
+    font-family: "Montserrat", sans-serif;
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 73.14px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-family: "Montserrat";
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 48px;
+    color: #202939;
+    margin: 20px 0px;
+}
+
+h3 {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 28px;
+    font-family: 'Montserrat';
+    text-transform: capitalize;
+    color: #000;
+}
+
+h4 {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 28px;
+    font-family: 'Montserrat';
+    color: #000;
+}
+
+h5 {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+h6 {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+
+/*back to top*/
+
+#back-to-top {
+    position: fixed;
+    bottom: 2em;
+    right: 0;
+    z-index: 99999999;
+    width: 50px;
+    margin-right: 10px;
+    height: 48px;
+    animation: rotate 10.5s;
+    text-align: center;
+    line-height: 50px;
+    background: #252522;
+    color: #fff;
+    cursor: pointer;
+    border: 0;
+    border-radius: 0;
+    text-decoration: none;
+    transition: all 0.5s linear;
+    opacity: 0;
+}
+
+.show {
+    display: block !important;
+}
+
+#back-to-top.show {
+    opacity: 1;
+    right: 0;
+}
+
+/*back to top*/
+
+@font-face {
+    font-family: "Inter Bold";
+    src: url("../fonts/Inter-Bold.woff");
+}
+
+@font-face {
+    font-family: "Inter Light";
+    src: url("../fonts/Inter-Light.woff");
+}
+
+@font-face {
+    font-family: "Inter Medium";
+    src: url("../fonts/Inter-Medium.woff");
+}
+
+@font-face {
+    font-family: "Inter Regular";
+    src: url("../fonts/Inter-Regular.woff");
+}
+
+@font-face {
+    font-family: "Inter SemiBold";
+    src: url("../fonts/Inter-SemiBold.woff");
+}
+
+
+/*HEADER*/
+header {
+    position: absolute;
+    top: 0px;
+    left: 0;
+    right: 0;
+    z-index: 99999999;
+    margin-top: 20px;
+}
+
+.navbar-light {
+    align-items: flex-start;
+    padding: 10px 15px;
+    background: #00000073;
+    border: 1px solid #fff;
+    border-radius: 8px;
+}
+
+.menu-logo {
+    display: none;
+}
+
+a.navbar-brand {
+    position: relative;
+    z-index: 99;
+    padding: 0px;
+    font-size: unset;
+}
+
+div#navbarMobile {
+    justify-content: flex-end;
+}
+
+.navbar_content li {
+    padding: 0px;
+}
+
+.navbar_content a {
+    margin: 0px 22px;
+    text-transform: capitalize;
+    font-family: "Roboto";
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 15.4px;
+    color: #fff;
+}
+
+.navbar_content li:last-child a {
+    margin-right: 0px;
+}
+
+ul#menu-header-menu>li.current-menu-item>a {
+    color: #0C5DC1;
+}
+
+header .menu-item a:hover {
+    color: #0C5DC1;
+}
+
+ul#menu-header-menu li:hover>ul.sub-menu {
+    display: block;
+}
+
+ul.sub-menu {
+    list-style: none;
+    padding: 0px;
+    position: absolute;
+    display: none;
+    background: #db6237;
+    width: 242px;
+    border-radius: 6px;
+    box-shadow: 0px 29px 38px -50px #5f5f5f;
+    transform: translateX(-31%);
+}
+
+ul.sub-menu:before {
+    content: "";
+    width: 0;
+    height: 0;
+    border-left: 7px solid transparent;
+    border-right: 7px solid transparent;
+    border-bottom: 9px solid #db6237;
+    top: -9px;
+    left: 47%;
+    position: absolute;
+}
+
+ul#menu-header-menu .sub-menu li {
+    border-bottom: 1px solid #f9885f;
+}
+
+ul#menu-header-menu .sub-menu li:last-child {
+    border: none;
+}
+
+.navbar_content .sub-menu a {
+    padding-bottom: 0;
+    display: block;
+    color: #fff;
+    font-size: 16px;
+}
+
+header .sub-menu .menu-item a:hover {
+    color: #fff;
+}
+
+/*HEADER*/
+
+/* Header Banner */
+.post-header-banner,
+.header-slider-image,
+.header-banner-video,
+.header-banner {
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    height: 100%;
+}
+
+.header-slider-image img,
+.header-banner-video video {
+    width: 100%;
+    display: block;
+}
+
+.header-banner-description {
+    position: absolute;
+    top: 50%;
+    left: 0px;
+    right: 0px;
+    transform: translateY(-50%);
+    z-index: 11;
+    text-align: center;
+}
+
+.header-small-title {
+    font-family: "Montserrat";
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 21.94px;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.header-banner-content p {
+    font-family: "Montserrat";
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 37px;
+    text-align: center;
+    color: #fff;
+    margin-bottom: 40px;
+}
+
+.home-button a {
+    background: #0C5DC1;
+    border: 1px solid #0C5DC1;
+    border-radius: 6px;
+    color: #fff;
+    font-family: "Roboto";
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 17.6px;
+    padding: 10px 20px;
+}
+
+/* Header Banner */
+
+/*FOOTER*/
+
+footer {
+    background-color: #fff;
+    padding: 50px 0px;
+}
+
+.socia-site-icons.row {
+    margin: 20px 0px 0px 0px;
+}
+
+.social-icon-app a {
+    color: #fff;
+    font-size: 17px;
+    background: #0C5DC1;
+    border-radius: 50px;
+    margin-right: 12px;
+    display: flex;
+    width: 32px;
+    height: 32px;
+    align-items: center;
+    justify-content: center;
+}
+
+footer li {
+    padding: 0px;
+    margin-bottom: 1rem;
+}
+
+footer p, footer ul li a, footer a, footer li {
+    color: #000000;
+    font-family: "Montserrat";
+    font-size: 15.75px;
+    font-weight: 400;
+    line-height: 27.3px;
+}
+
+footer p a {
+   color: #0C5DC1;
+   font-weight: 500;
+   text-decoration: underline;
+}
+
+footer h2 {
+    font-family: Montserrat;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 18.72px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.footer-copyright-content {
+    margin-top: 30px;
+    width: 80%;
+}
+
+.footer-contact-section {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    flex-wrap: wrap;
+}
+
+/*FOOTER*/
+
+/* Form */
+
+
+form label {
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+textarea,
+input {
+    width: 100%;
+    background: #F1E9D9;
+    font-size: 17px;
+    line-height: 26px;
+    font-family: 'Inter Regular';
+    color: #000;
+    border: unset;
+    padding: 8px 15px;
+}
+
+textarea::placeholder,
+input::placeholder {
+    font-size: 17px;
+    line-height: 26px;
+    font-family: 'Inter Regular';
+    color: #000;
+    text-transform: uppercase;
+}
+
+textarea:focus-visible,
+input:focus-visible {
+    outline: unset;
+}
+
+input.wpcf7-form-control.wpcf7-submit.has-spinner {
+    background: #fff;
+    width: unset;
+    color: #EA562F;
+    font-family: 'Inter Bold';
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 18px;
+    padding: 8px 50px;
+}
+
+textarea {
+    height: 160px;
+}
+
+label.contact-form-textarea {
+    display: none;
+}
+
+
+form .wpcf7-list-item {
+    margin-left: 0px;
+}
+
+form .wpcf7-list-item label {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+form .wpcf7-list-item input {
+    width: 20px;
+    height: 20px;
+}
+
+form .wpcf7-list-item-label {
+    font-size: 18px;
+    font-family: 'Inter Medium';
+    font-weight: 500;
+    margin-left: 15px;
+}
+
+.wpcf7-form-control-wrap {
+    display: block;
+}
+
+footer .footer-form a,
+footer .footer-form p {
+    font-size: 14px;
+    line-height: 24px;
+    color: #fff;
+}
+
+form .wpcf7-not-valid-tip {
+    color: #000000;
+}
+
+/* Form */
+
+/* common section */
+
+.testimonial-section {
+    margin: 30px 0px;
+}
+
+.testimonial-section-title {
+    text-align: center;
+}
+
+.testimonial-section-small-title {
+    background: #EBEFF5;
+    display: inline-block;
+    border-radius: 24px;
+    padding: 4px 12px;
+    font-family: "Montserrat";
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 24px;
+    color: #202939;
+}
+
+.testimonial-section-content {
+    box-shadow: 0px 12px 16px -4px #10182814;
+    /* box-shadow: 0px 4px 6px -2px #10182808; */
+    border-radius: 16px;
+    background: #fff;
+    border: 1px solid #EEF2F6;
+    padding: 30px;
+}
+
+.testimonial-section-content p {
+    font-family: "Montserrat";
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #697586;
+    margin: 20px 0px;
+}
+
+.testimonial-section-desc {
+    display: flex;
+    align-items: center;
+}
+
+.testimonial-section-person {
+    padding-left: 15px;
+}
+
+.testimonial-section-person h3 {
+    font-family: "Montserrat";
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    color: #202939;
+}
+
+.testimonial-section-person p {
+    font-family: "Montserrat";
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #697586;
+    margin: 0px;
+}
+
+.faq h2 {
+    margin-bottom: 15px;
+}
+
+.faq h2, .faq p {
+    text-align: center;
+    color: #000;
+}
+
+.accordionExample {
+    margin-top: 70px;
+}
+
+.card {
+    border: none;
+    border-top: 1px solid #DEDEDE;
+    border-bottom: 1px solid #DEDEDE;
+    border-radius: unset;
+}
+
+.faq .card-header {
+    border-bottom: unset;
+    border-radius: unset;
+    background: #fff;
+}
+
+.faq .card-header ul {
+    margin-bottom: 0px;
+    list-style: none;
+    padding-left: 0px;
+}
+
+.faq .card-header ul button {
+    border-radius: unset;
+    padding: 20px 20px;
+}
+
+.faq .card-header .btn.focus, .faq .card-header .btn:focus {
+    outline: 0;
+    box-shadow: unset;
+}
+
+.faq .card-header ul li {
+    font-size: 24px;
+    line-height: 40px;
+    padding: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+button.btn li:after {
+    content: "\f00d";
+    background: #0C5DC1;
+    color: #fff;
+    width: 62px;
+    height: 62px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'FontAwesome';
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 28px;
+}
+
+button.btn.collapsed li:after {
+    content: "\2b";
+    background: #F7F7F7;
+    color: #786F77;
+}
+
+.faq-content {
+    padding: 0px 20px 20px;
+    width: 90%;
+}
+
+.faq-content p {
+    text-align: left;
+    font-size: 19px;
+    line-height: 31px;
+    font-family: 'Inter';
+    font-weight: 400;
+    color: #786F77;
+}
+
+.footer-top-section {
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    height: 100%;
+}
+
+.footer-top-description {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 0px;
+    right: 0px;
+}
+
+.footer-top-desc h2 {
+    font-family: "Inter";
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 53px;
+    color: #FFFFFF;
+}
+
+.footer-top-desc p {
+    font-family: "Inter";
+    font-size: 21px;
+    font-weight: 400;
+    line-height: 30.5px;
+    color: #FFFFFF;
+    margin-bottom: 30px;
+}
+
+/* commmon section */
+
+
+/*  HOMEPAGE  */
+
+.home-about-section {
+    background: #ECF6FF;
+    padding: 30px 0px 50px;
+}
+
+.home-about-section-title h2 {
+    color: #000;
+}
+
+.home-about-section-repeater {
+    margin-top: 20px;
+}
+
+.home-about-section-content {
+    border: 1px solid #FFFFFF;
+    border-radius: 8px;
+    background: #fff;
+    height: 100%;
+    box-shadow: 0px 4px 4px 0px #ECF6FF;
+    padding: 20px 30px;
+}
+
+.home-about-section-content h3 {
+    font-family: "Montserrat";
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 60px;
+    color: #0C5DC1;
+}
+
+.home-about-section-content p {
+    line-height: 33.6px;
+    font-size: 19px;
+}
+
+.home-product-section {
+    background: #000;
+    padding: 50px 0px 120px;
+}
+
+.home-product-title-description {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.home-product-title-description h2 {
+    color: #fff;
+}
+
+.tj-section-3-tab .nav-tabs {
+    border-bottom: unset;
+    margin-left: 50px;
+}
+
+.tj-section-3-tab .nav-tabs .nav-item {
+    margin: 0px 15px;
+}
+
+.tj-section-3-tab .nav-tabs .nav-item .nav-link {
+    color: #fff;
+    background: #111111;
+    border: 1px solid #111111;
+    border-radius: 6px;
+    font-family: "Montserrat";
+    font-size: 15.88px;
+    font-weight: 500;
+    line-height: 27.3px;
+}
+
+.tj-section-3-tab .nav-tabs .nav-link:focus, .tj-section-3-tab .nav-tabs .nav-link:hover {
+    border: 1px solid #111111;
+    color: #fff;
+}
+
+.tj-section-3-tab .nav-tabs .nav-link.active:hover,
+.tj-section-3-tab .nav-tabs .nav-item.show .nav-link, .tj-section-3-tab .nav-tabs .nav-link.active {
+    border: 1px solid #0C5DC1;
+    background: #0C5DC1;
+    color: #fff;
+    border-radius: 6px;
+    font-family: "Montserrat";
+    font-size: 15.63px;
+    font-weight: 500;
+    line-height: 27.3px;
+}
+
+.home-product-left {
+    padding-right: 0px;
+}
+
+.home-product-left img {
+    border-radius: 12px 0px 0px 12px;
+    width: 100%;
+}
+
+.home-product-right {
+    padding-left: 0px;
+    background: #1A1A1A;
+    border-radius: 0px 12px 12px 0px;
+    display: flex;
+    align-items: center;
+}
+
+.home-product-right-description {
+    padding: 30px 50px;
+}
+
+.home-product-right-description h3 {
+    font-family: "Montserrat";
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 64px;
+    color: #fff;
+}
+
+.home-product-right-description p {
+    color: #fff;
+    font-weight: 400;
+}
+
+.home-product-right-description p b, .home-product-right-description p strong {
+    font-weight: 600;
+} 
+
+
+.home-choose-section {
+    margin-bottom: 60px;
+}
+
+.home-choose-section-left {
+    padding-left: 0px;
+}
+
+.home-choose-section-left img {
+    width: 100%;
+}
+
+.home-choose-section-right {
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+}
+
+.home-choose-section-right-desc {
+    display: flex;
+    align-items: flex-start;
+    margin: 30px 0px;
+}
+
+.home-choose-section-right-desc-content h3 {
+    font-family: "Montserrat";
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 38.4px;
+}
+
+.home-choose-section-right-desc-content {
+    padding-left: 25px;
+}
+
+/*  HOMEPAGE  */
+
+/* Insulated Product*/
+.Insulated-glass-product-section {
+    margin-bottom: 30px;
+}
+
+.Insulated-glass-product-title {
+    text-align: center;
+    margin: 50px 0px 25px;
+}
+
+.Insulated-glass-product-heading {
+    font-size: 18px;
+    line-height: 22px;
+    font-family: 'Montserrat';
+    font-weight: 600;
+    color: #161616;
+}
+
+.Insulated-glass-product-left img {
+    margin-bottom: 25px;
+}
+
+.Insulated-glass-product-right-description {
+    box-shadow: 12px 12px 50px 0px #00000014;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    padding: 25px 25px;
+    margin: 20px 0px;
+}
+
+.Insulated-glass-product-right-description-number {
+    border: 1px solid #000000;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20px;
+}
+
+.Insulated-glass-product-description p {
+    color: #000000BF;
+}
+
+.Insulated-glass-product-right-content {
+    background: #ECF6FF;
+    border-radius: 24px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.Insulated-glass-product-right-contents h3, .Insulated-glass-product-right-contents p {
+    color: #333333;
+}
+
+.Insulated-glass-product-right-contents {
+    margin-left: 20px;
+}
+
+/* Insulated Product*/
+
+/* Flat class and architectural Metals */
+
+.product-section {
+    margin: 30px 0px;
+}
+
+.product-section-left-description ul {
+    padding-left: 25px;
+}
+
+.product-section-left-description li {
+    font-size: 14px;
+    line-height: 22px;
+    font-weight: 400;
+    color: #000000BF;
+    padding: 5px 0px;
+}
+
+.product-section-left-description li strong {
+    font-weight: 600;
+}
+
+.product-section-left p {
+    color: #000000BF;
+    font-weight: 400;
+}
+
+/* Flat class and architectural Metals */
+
+/* Tempered Glass*/
+
+.tempered-glass-section {
+    margin-bottom: 40px;
+}
+
+.tempered-glass-header-banner {
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    height: 100%;
+}
+
+.tempered-glass-title {
+    margin: 5px 0px 20px;
+}
+
+.tempered-glass-title p,
+.tempered-glass-title h2 {
+    color: #fff;
+}
+
+.tempered-glass-right .Insulated-glass-product-right-description {
+    align-items: flex-start;
+    background: #fff;
+    border-radius: 12px;
+}
+
+.tempered-glass-right-content {
+    padding-left: 20px;
+}
+
+.tempered-glass-right-content p {
+    font-size: 14px;
+    line-height: 22px;
+    font-weight: 400;
+    margin-bottom: 0px;
+}
+
+.tempered-glass-right .Insulated-glass-product-right-description:nth-child(1) {
+    margin-top: 0px;
+}
+
+/* Tempered Glass*/
+
+/* Delivery Page */
+
+.delivery-service-section-repeater-description {
+    background: #fff;
+    display: block;
+}
+
+.delivery-service-section-repeater-description .tempered-glass-right-content {
+    padding-left: 0px;
+    padding-top: 10px;
+}
+
+.delivery-service-section-description {
+    padding-bottom: 20px;
+}
+
+/* Delivery Page */
+
+/*  RESPONSIVENESS  */
+
+
+@media (min-width: 1600px) {
+
+    .container,
+    .container-lg,
+    .container-md,
+    .container-sm,
+    .container-xl {
+        max-width: 1440px;
+    }
+}
+
+@media screen and (min-width: 1440px) and (max-width: 1599px) {
+
+    .container,
+    .container-lg,
+    .container-md,
+    .container-sm,
+    .container-xl {
+        max-width: 1366px;
+    }
+}
+
+@media screen and (min-width: 1366px) and (max-width: 1439px) {
+
+    .container,
+    .container-lg,
+    .container-md,
+    .container-sm,
+    .container-xl {
+        max-width: 1280px;
+    }
+}
+
+@media screen and (max-width: 1439px) {
+
+}
+
+@media screen and (max-width: 1365px) {
+   .header-small-title {
+        font-size: 17px;
+        line-height: 19.94px;
+    }
+    
+    h1 {
+        font-size: 53px;
+        line-height: 62.14px;
+        margin-bottom: 15px;
+    }
+    
+    ul li, p {
+        font-size: 16px;
+        line-height: 25.8px;
+    }
+    
+    h3 {
+        font-size: 20px;
+        line-height: 23px;
+    }
+    
+    h4 {
+        font-size: 17px;
+        line-height: 24px;
+    }
+
+    .header-banner-content p {
+        font-size: 20px;
+        line-height: 28px;
+        margin-bottom: 30px;
+    }
+
+    .home-product-right-description h3 {
+        font-size: 32px;
+        line-height: 40px;
+    }
+
+    h2 {
+        font-size: 36px;
+        line-height: 44px;
+    }
+    
+    .home-choose-section-right-desc-content h3 {
+        font-size: 21px;
+        line-height: 34.4px;
+    }
+    
+    
+    .testimonial-section-content p {
+        font-size: 16px;
+        line-height: 26px;
+    }
+        
+    .testimonial-section-person h3 {
+        font-size: 14px;
+        line-height: 22px;
+    }
+    
+    .testimonial-section-person p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+}
+
+@media screen and (max-width: 1199.98px) {
+
+    h1 {
+        font-size: 45px;
+        line-height: 50.14px;
+    }
+    
+    h2 {
+        font-size: 25px;
+        line-height: 36px;
+    }
+    
+    h3 {
+        font-size: 18px;
+        line-height: 22px;
+    }
+
+    h4 {
+        font-size: 15px;
+        line-height: 21px;
+    }
+
+    ul li, p {
+        font-size: 14px;
+        line-height: 22.8px;
+    }
+
+    .header-banner-content p {
+        font-size: 19px;
+        line-height: 26px;
+    }
+    
+    
+   .home-about-section-content h3{
+        font-size: 30px;
+        line-height: 45px;
+    }
+    
+    .home-about-section-content p {
+        line-height: 24.6px;
+        font-size: 15px;
+    }
+    
+    .tj-section-3-tab .nav-tabs .nav-link.active:hover, .tj-section-3-tab .nav-tabs .nav-item.show .nav-link, .tj-section-3-tab .nav-tabs .nav-link.active,
+    .tj-section-3-tab .nav-tabs .nav-item .nav-link {
+        font-size: 14px;
+        line-height: 27.3px;
+    }
+    
+    .home-product-right-description {
+        padding: 20px 30px;
+    }
+    
+    
+    .home-product-right-description h3 {
+        font-size: 28px;
+        line-height: 38px;
+    }
+    
+    .home-choose-section-right {
+        padding-left: 15px;
+    }
+    
+    .home-choose-section-right-desc img {
+        width: 65px;
+    }
+    
+    .home-choose-section-right-desc-content {
+        padding-left: 20px;
+    }
+
+    .home-choose-section-right-desc-content h3 {
+        font-size: 19px;
+        line-height: 26.4px;
+    }
+    
+    .testimonial-section-content {
+        padding: 20px;
+    }
+    
+    .testimonial-section-content p {
+        font-size: 15px;
+       line-height: 24px;
+    }
+    
+    .testimonial-section-person p {
+        font-size: 13px;
+        line-height: 18px;
+    }
+    
+    .footer-top-desc h2 {
+        font-size: 34px;
+        line-height: 40px;
+    }
+    
+    .footer-top-desc p {
+        font-size: 18px;
+        line-height: 28.5px;
+   }
+    
+   .Insulated-glass-product-right-description {
+        padding: 20px 20px;
+    }
+    
+    .accordionExample {
+        margin-top: 50px;
+    }
+    
+    .faq .card-header ul li {
+        font-size: 20px;
+        line-height: 32px;
+    }
+    
+    button.btn li:after {
+        width: 52px;
+        height: 52px;
+    }
+    
+    .faq-content p {
+        font-size: 17px;
+        line-height: 29px;
+    }
+    
+    .Insulated-glass-product-right-content img {
+        width: 105px;
+    }
+    
+}
+
+@media screen and (max-width: 991.98px) {
+    .menu-logo {
+        display: block;
+    }
+
+    .menu-logo img {
+        width: 130px;
+    }
+
+    header {
+        position: relative;
+        margin-top: 0px;
+        background: #000;
+        z-index: 999999;
+    }
+
+    .navbar-light {
+        border: unset;
+    }
+
+    #toggle:checked~.toggle-btn {
+        position: fixed;
+        right: 20px;
+        top: 25px;
+    }
+
+    .toggle-btn {
+        z-index: 9999999999999;
+        cursor: pointer;
+        margin-bottom: 0px;
+    }
+
+    .cross-btn-image {
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: center;
+        position: relative;
+    }
+
+    .toggle-btn .bar:nth-child(1) {
+        transition: all 0.6s ease-in-out;
+    }
+
+    .toggle-btn .bar:nth-child(2) {
+        width: 60px;
+    }
+
+    .toggle-btn .bar {
+        width: 46px;
+        height: 2px;
+        opacity: 1;
+        margin: 5px 0px 5px auto;
+        background: #fff;
+        -webkit-transition: all 0.3s ease-in-out;
+        transition: all 0.3s ease-in-out;
+    }
+
+    #toggle:checked+label.toggle-btn .bar:nth-child(1) {
+        -webkit-transform: translateY(-11px);
+        transform: translateY(-11px);
+        opacity: 0;
+        transition: all 0.6s ease-in-out;
+    }
+
+    #toggle:checked~.toggle-btn .bar {
+        width: 35px;
+        height: 2px;
+        background-color: #ffffff;
+    }
+
+    header #toggle:checked+label.toggle-btn .bar:nth-child(2) {
+        -webkit-transform: translateY(0px) rotate(60deg);
+        transform: translateY(0px) rotate(55deg);
+    }
+
+    #toggle:checked+label.toggle-btn .bar:nth-child(3) {
+        -webkit-transform: translateY(-11px) rotate(-46deg);
+        transform: translateY(-7px) rotate(-55deg);
+    }
+
+    #toggle:checked~#navbarMobile {
+        opacity: 1;
+        visibility: visible;
+        z-index: 9999999;
+    }
+
+    #navbarMobile {
+        display: block;
+        opacity: 0;
+        visibility: hidden;
+    }
+
+    .navbar-collapse {
+        position: fixed;
+        overflow: hidden;
+        top: 0;
+        right: 0;
+        left: 0;
+        bottom: 0;
+        background: #000;
+        transition: 0.3s;
+        z-index: 99999999999999999999999;
+    }
+
+    .navbar_content {
+        position: fixed;
+        overflow: scroll;
+        top: 0;
+        right: 0;
+        left: 0;
+        bottom: 0;
+        background: #000;
+        transition: 0.3s;
+        z-index: 9999999999999999;
+    }
+
+    .navbar ul {
+        display: block;
+        position: absolute;
+        top: 120px;
+        right: 15px;
+        bottom: 15px;
+        left: 15px;
+        padding: 10px 0;
+        background-color: #000;
+        padding: 15px;
+        transition: 0.3s;
+        text-align: center;
+        border-radius: 7px;
+    }
+
+    .navbar_content li {
+        margin-bottom: 0px;
+        padding: 4px 0px;
+        border-bottom: 1px solid #fff;
+    }
+
+    .navbar_content a {
+        margin: 0px !important;
+        display: block;
+        padding: 12px;
+        text-align: center;
+        color: #ffffff;
+        font-size: 15px;
+        line-height: 20px;
+    }
+
+    header .menu-item a:hover {
+        color: #ffffff;
+    }
+
+    ul#menu-header-menu>li.current-menu-item>a {
+        color: #ffffff;
+    }
+
+    ul.sub-menu {
+        list-style: none;
+        padding: 0px;
+        position: relative;
+        display: block;
+        background: no-repeat;
+        width: 90%;
+        margin: 5px auto 0px;
+        border-radius: 6px;
+        transform: translateX(0);
+        border: 1px solid rgb(205 205 205 / 50%);
+        top: 0px;
+        left: 0px;
+        background-image: linear-gradient(92.35deg, #EC4E4E -0.09%, #F3549E 99.83%);
+    }
+
+    ul.sub-menu:before {
+        content: "";
+        width: 0;
+        height: 0;
+        border-left: 7px solid transparent;
+        border-right: 7px solid transparent;
+        border-bottom: 9px solid #ffffff;
+        top: -9px;
+        left: 49%;
+        position: absolute;
+    }
+
+    ul#menu-mobile-menu .sub-menu li {
+        border-bottom: 1px solid #fff;
+        padding: 12px 10px;
+    }
+
+    .navbar_content .sub-menu a {
+        padding-bottom: 0;
+        display: block;
+        color: #ffffff;
+        font-size: 15px;
+        font-family: 'Roboto';
+        font-weight: 400;
+        padding: 0px;
+        line-height: 20px;
+    }
+
+    .header-small-title {
+        font-size: 15px;
+        line-height: 15.94px;
+    }
+
+    h1 {
+        font-size: 35px;
+        line-height: 40.14px;
+    }
+    
+    h3 {
+        font-size: 16px;
+        line-height: 20px;
+    }
+    
+    h4 {
+        font-size: 14px;
+        line-height: 19px;
+    }
+    
+    .header-banner-content p {
+        font-size: 17px;
+        line-height: 23px;
+    }
+
+    .home-button a {
+        font-size: 14px;
+        line-height: 15.6px;
+    }
+
+    .home-about-section-content {
+        padding: 15px 20px;
+    }
+   
+   .home-about-section-content h3 {
+        font-size: 24px;
+        line-height: 40px;
+    }
+   
+   .home-about-section-content p {
+        line-height: 23.6px;
+        font-size: 14px;
+    }
+   
+   
+   .tj-section-3-tab .nav-tabs .nav-link.active:hover, .tj-section-3-tab .nav-tabs .nav-item.show .nav-link, .tj-section-3-tab .nav-tabs .nav-link.active, .tj-section-3-tab .nav-tabs .nav-item .nav-link {
+        font-size: 13px;
+        line-height: 25.3px;
+    }
+    
+    
+   .home-product-title-description {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .tj-section-3-tab .nav-tabs {
+        margin-left: 0px;
+        justify-content: center;
+    }
+   
+    .home-product-right-description h3 {
+        font-size: 24px;
+        line-height: 32px;
+    }
+   
+   .home-product-left img {
+        height: 100%;
+        object-fit: cover;
+    }
+   
+   .home-product-section {
+        background: #000;
+        padding: 30px 0px 75px;
+    }
+   
+   .home-choose-section-right-desc img {
+        width: 50px;
+    }
+    
+    .home-choose-section-right-desc-content h3 {
+        font-size: 17px;
+        line-height: 22.4px;
+    }
+    
+    .footer-top-section {
+        background-position: right;
+    }
+        
+    .footer-top-section img {
+        display: none;
+    }
+    
+    .footer-top-description {
+        position: relative;
+        transform: translateY(0px);
+        top: 0px;
+        padding: 20px 0px 50px;
+    }
+
+    .footer-top-desc h2 {
+        font-size: 30px;
+        line-height: 37px;
+    }
+    
+    .footer-top-desc p {
+        font-size: 17px;
+        line-height: 26.5px;
+    }
+    
+    footer p, footer ul li a, footer a, footer li {
+        font-size: 15px;
+        line-height: 25.3px;
+    }
+    
+    .faq .card-header ul li {
+        font-size: 16px;
+        line-height: 28px;
+    }
+    
+    .faq-content p {
+        font-size: 15px;
+        line-height: 22px;
+    }
+    
+    .Insulated-glass-product-right-description {
+        padding: 15px 15px;
+    }
+    
+    .Insulated-glass-product-right-description-number {
+        width: 30px;
+        height: 30px;
+        padding: 15px;
+        margin-right: 15px;
+    }
+    
+    .Insulated-glass-product-right-content {
+        padding: 15px;
+    }
+    
+    
+}
+
+
+@media screen and (max-width: 767.98px) {
+   
+    h1 {
+        font-size: 30px;
+        line-height: 35.14px;
+    }
+    
+   .home-about-section-repeater {
+        margin-top: 10px;
+    }
+
+   .home-about-section-description {
+        margin: 10px 0px;
+    }
+   
+   .tj-section-3-tab .nav-tabs .nav-link.active:hover, .tj-section-3-tab .nav-tabs .nav-item.show .nav-link, .tj-section-3-tab .nav-tabs .nav-link.active, .tj-section-3-tab .nav-tabs .nav-item .nav-link {
+        font-size: 12px;
+        line-height: 23.3px;
+        padding: 6px 12px;
+    }
+    .tj-section-3-tab .nav-tabs .nav-item {
+        margin: 0px 5px;
+    }
+    .home-product-left {
+        padding-right: 15px;
+    }
+   
+   .home-product-left img {
+        border-radius: 12px 12px 0px 0px;
+        width: 100%;
+    }
+    
+    .home-product-right {
+        padding-left: 15px;
+        background: unset;
+        border-radius: 0px;
+    }
+   
+   .home-product-right-description {
+        background: #1A1A1A;
+        border-radius: 0px 0px 12px 12px;
+    }
+ 
+    .home-product-right-description {
+        padding: 20px 20px;
+    }
+    
+    .home-choose-section-left {
+        padding-right: 0px;
+    }
+    
+    .home-choose-section {
+        margin-bottom: 0px;
+    }
+    
+    .footer-top-description {
+        padding: 20px 0px 80px;
+    }
+    
+    .footer-contact-section {
+        align-content: flex-start;
+    }
+    
+    .footer-right-section {
+        margin: 10px 0px;
+    }
+    
+    .faq .card-header ul button {
+        padding: 15px 15px;
+    }
+    
+    .faq-content {
+        padding: 0px 15px 20px;
+        width: 100%;
+    }
+    
+    button.btn li:after {
+        width: 45px;
+        height: 45px;
+        padding: 20px;
+        margin-left: 10px;
+    }
+    
+    .Insulated-glass-product-right {
+        margin-top: 30px;
+    }
+    
+    .product-section {
+        margin: 20px 0px 50px;
+    }
+    
+    .product-section-right {
+        margin-top: 20px;
+    }
+    
+}
+
+@media screen and (max-width: 575px) {
+
+     .header-banner {
+        height: 320px;
+    }
+
+    .tj-section-3-tab .nav-tabs .nav-link.active:hover, .tj-section-3-tab .nav-tabs .nav-item.show .nav-link, .tj-section-3-tab .nav-tabs .nav-link.active, .tj-section-3-tab .nav-tabs .nav-item .nav-link {
+        font-size: 14px;
+        line-height: 25.3px;
+        padding: 6px 15px;
+    }
+
+    .tj-section-3-tab .nav-tabs .nav-item {
+        margin: 0px 10px;
+    }
+
+    .toggle-btn .bar {
+        width: 30px;
+    }
+
+    .toggle-btn .bar:nth-child(2) {
+        width: 45px;
+    }
+    
+    #toggle:checked~.toggle-btn .bar {
+        width: 25px;
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+    
+    .navbar-light {
+        padding: 15px 0px;
+    }
+    
+    h1 {
+        font-size: 24px;
+        line-height: 31.14px;
+    }
+    
+    h2 {
+        font-size: 20px;
+        line-height: 28px;
+    }
+    
+    .header-banner-content p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+    
+    .home-about-section {
+        padding: 15px 0px 40px;
+    }
+    
+    .home-about-section-content h3 {
+        font-size: 22px;
+        line-height: 34px;
+    }
+    
+    .home-product-section {
+        padding: 20px 0px 50px;
+    }
+    
+    .tj-section-3-tab .nav-tabs .nav-link.active:hover, .tj-section-3-tab .nav-tabs .nav-item.show .nav-link, .tj-section-3-tab .nav-tabs .nav-link.active, .tj-section-3-tab .nav-tabs .nav-item .nav-link {
+        font-size: 13px;
+        line-height: 23.3px;
+        padding: 6px 15px;
+    }
+    
+     .home-product-right-description h3 {
+        font-size: 20px;
+        line-height: 29px;
+    }
+  
+    .home-choose-section-right-desc {
+        margin: 20px 0px;
+    }
+  
+   .footer-top-desc h2 {
+        font-size: 26px;
+        line-height: 32px;
+    }
+  
+   .footer-top-desc p {
+        font-size: 16px;
+        line-height: 22.5px;
+    }
+  
+   .tempered-glass-right .Insulated-glass-product-right-description {
+        display: block;
+    }
+  
+   .tempered-glass-right-content {
+        padding-left: 0px;
+        padding-top: 14px;
+    }
+  
+  
+    .Insulated-glass-product-right-description {
+        padding: 20px 15px;
+    }
+
+     .faq .card-header ul li {
+        font-size: 15px;
+        line-height: 21px;
+    }
+  
+   .faq-content p {
+        font-size: 14px;
+        line-height: 21px;
+    }
+    
+    .Insulated-glass-product-title {
+        margin: 30px 0px 20px;
+    }
+        
+    .Insulated-glass-product-heading {
+        font-size: 16px;
+        line-height: 20px;
+    }
+    
+    .Insulated-glass-product-right-content {
+        display: block;
+    }
+    
+    .Insulated-glass-product-right-contents {
+        margin-left: 0px;
+        margin-top: 20px;
+    }
+    
+  
+}
+
+
+/*  RESPONSIVENESS  */
