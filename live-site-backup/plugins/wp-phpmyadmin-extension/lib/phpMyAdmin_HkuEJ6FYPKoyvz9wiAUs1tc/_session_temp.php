@@ -1,0 +1,1 @@
+<?php $sess_vars = ["time"=>1735897994, "name"=>"wp_pma_78NSGVak5sqd9E",  "value"=>"wp_pma_yZSJgXkTRdAKpo072EOnc4w",  "require_ip"=>true, "ip"=>"103.206.172.231", "strip_slashes"=>true];

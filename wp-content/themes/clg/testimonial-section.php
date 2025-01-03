@@ -47,20 +47,20 @@ if ($fea == "Show") { ?>
         <div class="container">
             <div class="faq ul-list-img row">
                 <div class="col-md-12">
-                    <?php $cn2 = get_field("faq_title");
+                    <?php $cn2 = get_field("faq_title", "option");
                     if (!empty($cn2)) { ?>
                     <h2><?php echo $cn2; ?> </h2>
                     <?php } ?>
                     
-                    <?php $cn2 = get_field("faq_content");
+                    <?php $cn2 = get_field("faq_content", "option");
                     if (!empty($cn2)) { ?>
                     <?php echo $cn2; ?>
                     <?php } ?>
     
                     <div class="accordionExample" id="accordion">
-                        <?php if (have_rows('faq_repeater')) : ?>
+                        <?php if (have_rows('faq_repeater', "option")) : ?>
                         <?php $cn = 0;
-                            while (have_rows('faq_repeater')) : the_row(); ?>
+                            while (have_rows('faq_repeater', "option")) : the_row(); ?>
                         <div class="card">
                             <div class="card-header p-0" id="heading<?php echo $cn; ?>">
                                 <h4 class="mb-0">
@@ -68,7 +68,7 @@ if ($fea == "Show") { ?>
                                         <button class="btn btn-block text-left collapsed" type="button"
                                             data-toggle="collapse" data-target="#collapse<?php echo $cn; ?>"
                                             aria-expanded="false" aria-controls="collapse<?php echo $cn; ?>" title="">
-                                            <li><?php the_sub_field('question'); ?></li>
+                                            <li><?php the_sub_field('question', "option"); ?></li>
                                         </button>
                                     </ul>
                                 </h4>
@@ -76,7 +76,7 @@ if ($fea == "Show") { ?>
                             <div id="collapse<?php echo $cn ?>" class="collapse" aria-labelledby="heading<?php echo $cn; ?>"
                                 data-parent="#accordion">
                                 <div class="card-body faq-content">
-                                    <?php the_sub_field('answer'); ?>
+                                    <?php the_sub_field('answer', "option"); ?>
                                 </div>
                             </div>
                         </div>
