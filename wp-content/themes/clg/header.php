@@ -28,11 +28,13 @@
     <link rel="stylesheet" type="text/css" href="<?php bloginfo('template_directory'); ?>/css/slick.css" />
     <link rel="stylesheet" type="text/css" href="<?php bloginfo('template_directory'); ?>/css/slick-theme.css" />
     <link rel="stylesheet" type="text/css" href="<?php bloginfo('template_directory'); ?>/css/jquery.fancybox.css" />
-    <link rel="stylesheet" type="text/css" href="<?php bloginfo('template_directory'); ?>/css/style.css?v=1.0" />
+    <link rel="stylesheet" type="text/css" href="<?php bloginfo('template_directory'); ?>/css/style.css?v=1.12" />
 
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
     
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        
+            <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
 
     <link href="https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,500,500i,700,700i&display=swap" rel="stylesheet">
 
@@ -51,7 +53,7 @@
             <div class="row">
                 <div class="col-md-12 navigation-section">
                     <nav class="navbar navbar-expand-lg navbar-light">
-                        <a class="navbar-brand mr-auto rotate " href="<?php echo get_home_url(); ?>">
+                        <a class="navbar-brand mr-auto rotate " href="<?php echo get_home_url(); ?>"> 
                             <img src="<?php the_field("header_logo", "options"); ?>" alt="" />
                         </a>
                         <input type="checkbox" id="toggle" style="display:none;">
@@ -73,7 +75,8 @@
                                 <?php
                                 $defaults = array(
                                     'menu' => 'header menu',
-                                    'menu_class' => 'nav navbar-nav'
+                                    'menu_class' => 'nav navbar-nav',
+                                    'walker' => new Custom_Walker_Nav_Menu()
                                 );
                                 wp_nav_menu($defaults);
                                 ?>

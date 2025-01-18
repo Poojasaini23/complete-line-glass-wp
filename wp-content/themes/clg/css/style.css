@@ -21,10 +21,10 @@ ul li a {
 
 a {
   color: black;
-}
+} 
 
-ul li {
-  padding: 10px 0px;
+ul li { 
+  padding: 10px 0px; 
 }
 
 ul li,
@@ -249,9 +249,6 @@ header .sub-menu .menu-item a:hover {
   color: #fff;
 }
 
-.navbar_content .sub-menu li:last-child a {
-  margin-right: 22px;
-}
 
 /*HEADER*/
 
@@ -775,14 +772,14 @@ button.btn.collapsed li:after {
 }
 
 .home-product-right-description {
-  padding: 30px 50px;
+  padding: 30px 30px 30px 50px;
 }
 
 .home-product-right-description h3 {
   font-family: "Montserrat";
-  font-size: 40px;
+  font-size: 36px;
   font-weight: 700;
-  line-height: 64px;
+  line-height: 62px;
   color: #fff;
 }
 
@@ -1160,8 +1157,8 @@ button.btn.collapsed li:after {
   }
 
   .home-product-right-description h3 {
-    font-size: 32px;
-    line-height: 40px;
+      font-size: 31px;
+      line-height: 40px;
   }
 
   h2 {
@@ -1192,6 +1189,7 @@ button.btn.collapsed li:after {
   .navbar_content li {
     margin: 0px 18px;
   }
+  
 }
 
 @media screen and (max-width: 1199.98px) {
@@ -1259,8 +1257,8 @@ button.btn.collapsed li:after {
   }
 
   .home-product-right-description h3 {
-    font-size: 28px;
-    line-height: 38px;
+	  font-size: 26px;
+      line-height: 36px;
   }
 
   .home-choose-section-right {
@@ -1868,8 +1866,8 @@ button.btn.collapsed li:after {
   }
 
   .home-product-right-description h3 {
-    font-size: 20px;
-    line-height: 29px;
+		font-size: 16px;
+        line-height: 26px;
   }
 
   .home-choose-section-right-desc {

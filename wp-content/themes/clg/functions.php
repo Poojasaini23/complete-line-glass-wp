@@ -15,7 +15,7 @@
 	Theme Support
 \*------------------------------------*/
 
-if (!isset($content_width)) {
+if (!isset($content_width)) { 
     $content_width = 900;
 }
 
@@ -78,7 +78,7 @@ function html5blank_nav()
             'items_wrap' => '<ul>%3$s</ul>',
             'depth' => 0,
             'walker' => ''
-        )
+        ) 
     );
 }
 
@@ -99,7 +99,7 @@ function html5blank_header_scripts()
         wp_register_script('fancybox', get_template_directory_uri() . '/js/jquery.fancybox.js', array('jquery'), '3.5.7'); // Conditional script(s)
         wp_enqueue_script('fancybox'); // Enqueue it!
 
-        wp_register_script('scripts', get_template_directory_uri() . '/js/scripts.js', array('jquery'), '1.10.2'); // Conditional script(s)
+        wp_register_script('scripts', get_template_directory_uri() . '/js/scripts.js', array('jquery'), '1.10.4'); // Conditional script(s)
         wp_enqueue_script('scripts'); // Enqueue it!
 
 
@@ -460,3 +460,31 @@ function create_people_post_type()
 
 */
 
+
+
+// function for svg file :-
+function upload_svg_files($allowed)
+{
+    if (!current_user_can('manage_options'))
+        return $allowed;
+    $allowed['svg'] = 'image/svg+xml';
+    return $allowed;
+}
+add_filter('upload_mimes', 'upload_svg_files');
+
+
+
+
+
+class Custom_Walker_Nav_Menu extends Walker_Nav_Menu {
+    public function start_el(&$output, $item, $depth = 0, $args = null, $id = 0) {
+        $has_children = !empty($item->classes) && in_array('menu-item-has-children', $item->classes);
+        $output .= '<li class="' . implode(' ', $item->classes) . '">';
+        $output .= '<a href="' . esc_url($item->url) . '">' . esc_html($item->title) . '</a>';
+        if ($has_children) {
+            $output .= '<span class="submenu-toggle" data-bs-toggle="collapse" aria-expanded="false">'
+                . '<i class="bi bi-chevron-down"></i>'
+                . '</span>';
+        }
+    }
+}

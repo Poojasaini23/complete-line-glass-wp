@@ -19,7 +19,7 @@
                         foreach ($Case as $Case_list) {
                     ?>
                             <div class="social-icon-app">
-                                <a target="_blank" href="<?php echo $Case_list['social_media_repeater_url']; ?>">
+                                <a target="_blank" href="<?php echo $Case_list['social_media_repeater_url']; ?>"> 
                                     <?php echo $Case_list['social_media_repeater_text']; ?>
                                 </a>
                             </div>
@@ -32,10 +32,10 @@
                     <?php the_field("copyright_content", "option"); ?>
                 </div>
             </div>
-            <div class="col-md-4 footer-right-section">
+            <div class="col-xl-5 col-md-4 footer-right-section">
                 <h2><?php the_field("quick_link_title", "options");?></h2>
                 <div class="row footer-menu">
-                    <div class="col-xl-6 footer-left-menu">
+                    <div class="col-xl-5 footer-left-menu">
                         <?php
                             $defaults = array(
                                 'menu' => 'footer menu',
@@ -44,7 +44,7 @@
                             wp_nav_menu($defaults);
                         ?>
                     </div>
-                    <div class="col-xl-6 footer-right-menu">
+                    <div class="col-xl-7 footer-right-menu">
                         <?php
                             $defaults = array(
                                 'menu' => 'footer menu 1',
@@ -56,7 +56,7 @@
                 </div>
             </div>
 
-            <div class="col-md-4 footer-contact-section">
+            <div class="col-xl-3 col-md-4 footer-contact-section">
                <h2><?php the_field("contact_title", "options");?></h2>
                <?php the_field("contact_content", "option"); ?>
             </div>
@@ -64,7 +64,40 @@
         </div>
     </div>
 
+<script>
 
+document.addEventListener('DOMContentLoaded', function () {
+    const toggles = document.querySelectorAll('.submenu-toggle');
+
+    toggles.forEach(toggle => {
+        toggle.addEventListener('click', function (e) {
+            e.preventDefault();
+
+            const currentSubmenu = this.parentElement.querySelector('.sub-menu');
+            const allSubmenus = document.querySelectorAll('.sub-menu');
+
+            // Close all other submenus
+            allSubmenus.forEach(submenu => {
+                if (submenu !== currentSubmenu) {
+                    submenu.classList.remove('show');
+                    submenu.previousElementSibling
+                        ?.querySelector('.submenu-toggle i')
+                        .classList.replace('bi-chevron-up', 'bi-chevron-down');
+                }
+            });
+
+            // Toggle current submenu
+            if (currentSubmenu) {
+                const isVisible = currentSubmenu.classList.contains('show');
+                currentSubmenu.classList.toggle('show', !isVisible);
+                this.querySelector('i').classList.toggle('bi-chevron-down', isVisible);
+                this.querySelector('i').classList.toggle('bi-chevron-up', !isVisible);
+            }
+        });
+    });
+});
+
+</script>
 
 </footer>
 </body>

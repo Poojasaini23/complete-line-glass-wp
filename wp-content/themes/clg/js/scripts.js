@@ -21,7 +21,7 @@ jQuery(document).ready(function () {
             },
                 700
             );
-        });
+        }); 
     }
 
     if (jQuery("header").length) {
@@ -86,5 +86,57 @@ jQuery(document).ready(function () {
             }
         ],
     });
+    
+    
+    
+     jQuery('.Projects-section-for').slick({
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        arrows: true,
+        fade: true,
+        adaptiveHeight: true,
+        asNavFor: '.Projects-section-nav',
+        prevArrow: '<div class="slick-nav prev-arrow"><i></i><svg><use xlink:href="#circle"></svg></div>',
+        nextArrow: '<div class="slick-nav next-arrow"><i></i><svg><use xlink:href="#circle"></svg></div>',
+    });
+    
+    jQuery('.Projects-section-nav').slick({
+        slidesToShow: 9,
+        slidesToScroll: 1,
+        asNavFor: '.Projects-section-for',
+        dots: false,
+        focusOnSelect: true,
+        arrows: false,
+        infinite: true,
+        responsive: [
+            {
+                breakpoint: 992,
+                settings: {
+                    slidesToShow: 7,
+                },
+            },
+            {
+                breakpoint: 768,
+                settings: {
+                    slidesToShow: 5,
+                    slidesToScroll: 1,
+                    infinite: true,
+                },
+            },
+
+            {
+                breakpoint: 480,
+                settings: {
+                    slidesToShow: 3,
+                    slidesToScroll: 1,
+                    infinite: true,
+                },
+            },
+        ],
+    });
+    
+    
+    
+    
 
 });
